@@ -17,3 +17,16 @@ This mini project creates "Campus Connect", a student-focused website. It includ
 
 OUTPUT:
 A complete, responsive, accessible and deployed Campus Connect website combining all techniques learned in the practicals.
+<img width="1122" height="362" alt="Screenshot 2026-12-09 200710" src="https://github.com/user-attachments/assets/a1fffbfb-fe8c-49f2-8975-92b74ee1cdaf" />
+
+
+
+
+
+
+
+
+
+
+
+
